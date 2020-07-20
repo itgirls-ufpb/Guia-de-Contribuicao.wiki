@@ -7,7 +7,9 @@
    * Criando um novo repositório
    * Clonando um repositório existente
    * Padrão dos nomes dos repositórios
-4. Forks
+4. Fork
+   * O que é um fork?
+   * Criando um fork
 5. Commits
 6. Branch
 7. Issues
