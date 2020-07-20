@@ -1,4 +1,4 @@
-# Sumário da Wiki
+# Sumário do Guia
 
 1. [Home](https://github.com/itgirls-ufpb/Guia-de-Contribuicao/wiki)
 2. [Sobre o projeto](https://github.com/itgirls-ufpb/Guia-de-Contribuicao/wiki/Sobre-o-projeto)
