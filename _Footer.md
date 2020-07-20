@@ -1,1 +1,1 @@
-©  2020 IT Girls - Garotas na Tecnologia da Informação.
+2020 IT Girls - Garotas na Tecnologia da Informação.
