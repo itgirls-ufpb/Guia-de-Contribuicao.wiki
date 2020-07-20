@@ -3,6 +3,10 @@
 1. [Home](https://github.com/itgirls-ufpb/Guia-de-Contribuicao/wiki)
 2. [Sobre o projeto](https://github.com/itgirls-ufpb/Guia-de-Contribuicao/wiki/Sobre-o-projeto)
 3. [Repositório](https://github.com/itgirls-ufpb/Guia-de-Contribuicao/wiki/Reposit%C3%B3rio)
+   * O que é um repositório?
+   * Criando um novo repositório
+   * Clonando um repositório existente
+   * Padrão dos nomes dos repositórios
 4. Forks
 5. Commits
 6. Branch
